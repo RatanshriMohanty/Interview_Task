@@ -1,0 +1,16 @@
+node_modules/
+*.log
+.DS_Store
+screenshots/
+*.png
+*.jpg
+.env
+coverage/
+.nyc_output/
+*.screenshot.png
+.wdio/
+logs/
+*.log
+allure-results/
+allure-report/
+

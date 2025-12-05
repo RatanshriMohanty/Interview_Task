@@ -1,0 +1,36 @@
+{
+  "name": "webdriverio-automation",
+  "version": "1.0.0",
+  "description": "WebdriverIO automation project with JavaScript/Node.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "wdio run wdio.conf.js",
+    "test:chrome": "wdio run wdio.conf.js --spec",
+    "test:firefox": "wdio run wdio.conf.js --spec",
+    "test:headless": "wdio run wdio.conf.js",
+    "test:juiceshop": "wdio run wdio.conf.js --spec tests/juiceShop.test.js",
+    "test:api": "mocha tests/juiceShopAPI.test.js --timeout 30000"
+  },
+  "keywords": [
+    "webdriverio",
+    "webdriver",
+    "automation",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@wdio/cli": "^8.15.0"
+  },
+  "devDependencies": {
+    "@wdio/local-runner": "^8.15.0",
+    "@wdio/mocha-framework": "^8.15.0",
+    "@wdio/spec-reporter": "^8.15.0",
+    "axios": "^1.13.2",
+    "chai": "^4.3.10",
+    "chromedriver": "^143.0.0",
+    "mocha": "^11.7.5",
+    "wdio-chromedriver-service": "^8.1.1",
+    "webdriverio": "^8.15.0"
+  }
+}
